@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Game</title>
+
+    <!-- ✅ Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  </head>
+
+  <body
+    class="bg-gray-900 text-white flex items-center justify-center min-h-screen"
+  >
+    <div class="container mx-auto p-6">
+      <!-- Progress Section -->
+      <div
+        id="progress"
+        class="mb-6 flex flex-col md:flex-row justify-between items-center gap-1"
+      >
+        <h1 class="text-3xl font-bold text-blue-400">Memory Game</h1>
+        <div class="text-lg">
+          Moves: <span id="moves" class="font-semibold">0</span> %
+        </div>
+
+        <!-- ✅ Progress Bar -->
+        <div class="w-[60%] bg-gray-700 h-4 rounded-full overflow-hidden mt-2">
+          <div
+            id="progressBar"
+            class="bg-blue-500 h-full transition-all duration-500"
+            style="width: 0%"
+          ></div>
+        </div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div
+        id="cards"
+        class="grid grid-cols-3 md:grid-cols-5 gap-8 bg-gray-800 p-4 rounded-2xl shadow-lg"
+      >
+        <!-- Cards will be inserted by main.ts -->
+      </div>
+      <button
+        id="restart"
+        class="mt-4 px-6 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg font-semibold transition"
+      >
+        Restart Game
+      </button>
+    </div>
+    <!-- ✅ Fireworks JS CDN -->
+    <script type="module" src="./dist/main.js"></script>
+  </body>
+</html>
